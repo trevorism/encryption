@@ -61,7 +61,7 @@ dependencies {
     runtimeOnly("ch.qos.logback:logback-classic")
 
     implementation 'org.jasypt:jasypt:1.9.3'
-    implementation('com.trevorism:micronaut-utility-beans:2.1.1')
+    implementation('com.trevorism:micronaut-utility-beans:2.3.0')
 
     testImplementation 'com.trevorism:test-result-events:0.3.0'
     acceptanceImplementation 'io.cucumber:cucumber-groovy:6.10.4'
