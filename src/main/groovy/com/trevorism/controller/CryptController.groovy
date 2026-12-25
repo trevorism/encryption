@@ -3,6 +3,7 @@ package com.trevorism.controller
 import com.trevorism.model.CryptRequest
 import com.trevorism.secure.Roles
 import com.trevorism.secure.Secure
+import groovy.transform.TypeChecked
 import io.micronaut.http.HttpStatus
 import io.micronaut.http.MediaType
 import io.micronaut.http.annotation.Body
@@ -13,6 +14,7 @@ import io.swagger.v3.oas.annotations.Operation
 import io.swagger.v3.oas.annotations.tags.Tag
 import org.jasypt.util.text.StrongTextEncryptor
 
+@TypeChecked
 @Controller("/crypt")
 class CryptController {
 
